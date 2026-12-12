@@ -38,4 +38,3 @@ Les données sont déjà **dédupliquées, écrêtées (1 %-99 %) et standardis�
 - [x] Partie A — Données et PCA
 - [ ] Partie B — t-SNE et UMAP
 - [ ] Partie C — K-Means, comparaison, conclusion
-- [ ] Assemblage du notebook final, rapport (8-12 pages), présentation
