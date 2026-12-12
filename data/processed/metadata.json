@@ -1,0 +1,45 @@
+{
+  "dataset": "Dry Bean Dataset (UCI id 602)",
+  "n_rows": 13543,
+  "n_features": 16,
+  "features": [
+    "Area",
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "AspectRatio",
+    "Eccentricity",
+    "ConvexArea",
+    "EquivDiameter",
+    "Extent",
+    "Solidity",
+    "Roundness",
+    "Compactness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor3",
+    "ShapeFactor4"
+  ],
+  "target": "Class",
+  "target_id": "Class_id",
+  "class_mapping": {
+    "BARBUNYA": 0,
+    "BOMBAY": 1,
+    "CALI": 2,
+    "DERMASON": 3,
+    "HOROZ": 4,
+    "SEKER": 5,
+    "SIRA": 6
+  },
+  "random_state": 42,
+  "preprocessing": {
+    "drop_duplicates": true,
+    "imputation": "median",
+    "winsorize": true,
+    "winsor_percentiles": [
+      0.01,
+      0.99
+    ],
+    "scaler": "StandardScaler"
+  }
+}

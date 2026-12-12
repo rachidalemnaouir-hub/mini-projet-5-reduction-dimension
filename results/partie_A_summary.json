@@ -1,0 +1,13 @@
+{
+  "n_rows_after_cleaning": 13543,
+  "n_features": 16,
+  "n_components_95pct": 4,
+  "n_components_99pct": 7,
+  "n_components_kaiser": 3,
+  "variance_pc1_pc2_pct": 82.51,
+  "silhouette_true_labels": {
+    "standardized_16D": 0.2592,
+    "pca_4D": 0.2491,
+    "pca_2D": 0.3425
+  }
+}
