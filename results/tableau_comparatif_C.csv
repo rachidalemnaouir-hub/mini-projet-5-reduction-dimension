@@ -1,0 +1,6 @@
+,Dimensions,Silhouette (vraies classes),Silhouette K-Means (k=7),ARI (k=7),NMI (k=7),Stabilité,Temps réduction (s),Temps K-Means (s),Temps total (s)
+Données standardisées (16D),16,0.259,0.309,0.664,0.708,0.577,0.0,0.499,0.499
+PCA 4D,4,0.249,0.327,0.654,0.695,0.862,0.032,0.218,0.25
+PCA 2D,2,0.343,0.441,0.685,0.726,0.729,0.005,0.15,0.155
+t-SNE 2D,2,0.401,0.464,0.627,0.707,0.764,37.611,0.189,37.8
+UMAP 2D,2,0.48,0.603,0.751,0.793,0.85,15.956,0.129,16.085
